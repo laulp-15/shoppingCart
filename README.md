@@ -1,16 +1,135 @@
-# React + Vite
+# 🛒 Carrito de Compras - React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Descripción
 
-Currently, two official plugins are available:
+Este proyecto consiste en la maquetación de un **carrito de compras** desarrollado con **React** y estilizado con **Bootstrap**.  
+La aplicación simula la visualización de productos y la estructura básica de una tienda online, permitiendo practicar la organización por características (*feature-based structure*) y el uso de componentes reutilizables.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Además, incluye una sección dedicada al uso de **props** en React para ilustrar cómo se transfieren datos entre componentes.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Características principales
 
-## Expanding the ESLint configuration
+- 🛒 Visualización de productos en formato tarjetas.
+- 🎨 Diseño responsive utilizando Bootstrap.
+- 🧩 Uso de componentes reutilizables.
+- 📦 Ejemplo práctico del uso de **props**.
+- 🗂 Organización del proyecto por características.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🖥 Interfaz gráfica
+
+La aplicación contiene:
+
+### 🔹 Header superior
+- Título del proyecto.
+- Barra de búsqueda.
+- Navegación.
+
+### 🔹 Pestañas principales
+- **Inicio** → visualización del carrito/productos.
+- **Articles**
+- **Props** → explicación y ejemplo del uso de props.
+
+### 🔹 Tarjetas de productos
+- Imagen  
+- Nombre  
+- Precio  
+- Botón de acción  
+
+El diseño utiliza colores oscuros y estilos Bootstrap para una apariencia moderna y clara.
+
+---
+
+## 🏗 Arquitectura del Proyecto
+
+El proyecto sigue una estructura **feature-based**, facilitando la escalabilidad y el mantenimiento.
+
+```
+PROYECTO 1
+└── myFirstApp
+    ├── dist
+    ├── node_modules
+    ├── public
+    │   └── img
+    │       ├── auricularesBluetooth.png
+    │       ├── camara.png
+    │       ├── logosena.png
+    │       ├── mouseinalambrico.png
+    │       ├── react.svg
+    │       ├── smartWatch.png
+    │       ├── ssd.png
+    │       ├── teclado.png
+    │       └── vite.svg
+    │
+    ├── src
+    │   ├── features
+    │   │   ├── layout
+    │   │   │   └── components
+    │   │   │       ├── Article.jsx
+    │   │   │       ├── Content.jsx
+    │   │   │       ├── Footer.jsx
+    │   │   │       ├── Header.jsx
+    │   │   │       └── Props.jsx
+    │   │   ├── hooks
+    │   │   ├── pages
+    │   │   └── products
+    │   │
+    │   ├── shared
+    │   │   ├── components
+    │   │   └── styles
+    │   │       ├── App.css
+    │   │       └── index.css
+    │   │
+    │   ├── App.jsx
+    │   ├── main.jsx
+    │   └── Routes.jsx
+    │
+    ├── .gitignore
+    ├── eslint.config.js
+    ├── index.html
+    ├── package-lock.json
+    ├── package.json
+    ├── README.md
+    └── vite.config.js
+
+```
+
+
+---
+
+## ⚛️ Uso de Props (Sección educativa)
+
+La pestaña **Props** muestra cómo los componentes pueden recibir datos dinámicos.
+
+### ¿Qué son los props?
+Los *props* (properties) permiten pasar información de un componente padre a un componente hijo, haciendo la interfaz dinámica y reutilizable.
+
+### Ejemplo básico
+
+```jsx
+<ProductCard 
+  nombre="Smartwatch"
+  precio={120}
+  imagen="/img/smartWatch.png"
+/>
+```
+
+Esto permite reutilizar el mismo componente con diferentes datos.
+
+---
+
+### Tecnologías utilizadas
+
+- React
+- JavaScript
+- Bootstrap
+- HTML5
+- CSS3
+
+## 👩‍💻 Datos del Autor
+
+**Nombre:** Laura Sofía Ulloa Panesso
+**Programa:** Análisis y Desarrollo de Software (ADSO)
